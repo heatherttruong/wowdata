@@ -1,9 +1,41 @@
 ---
-title: "Projects"
+title: "Field Photos!"
+editor_options: 
+  chunk_output_type: console
 ---
 
-## Project 1
+## MURI Deep Ocean Seabed Experiment in California (2025)
 
-## Project 2
+![Heading out of San Francisco](img/IMG_0275.jpeg)
 
-## Project 3
+![Sunrise](img/IMG_0295.jpeg)
+
+![Working on the lander](img/IMG_0327.jpeg)
+
+![ROV Jason control room](img/IMG_0416.jpeg)
+
+![Obligatory gummy suit try on](img/IMG_8631.png)
+
+## Alewife Study at the Cooperative Institute of Great Lakes Research (2023)
+
+![Shakedown cruise in Lake Michigan](img/IMG_5272.JPG)
+
+![Hazy days](img/IMG_5423.JPG)
+
+![Glider deployment](img/IMG_5757.JPG)
+
+![Rinsing the ichthyoplankton net](img/IMG_5821.JPG)
+
+![Any fish??](img/IMG_5825.JPG)
+
+## Scientist-at-Sea in the Northern Gulf of Mexico (2022)
+
+![First sunrise in the nGOM](img/IMG_1297.JPG)
+
+![Big catch!](img/IMG_3833.jpeg)
+
+![Tuuuuuuuna](img/IMG_3840.jpeg)
+
+![Cutting up the bait](img/IMG_3849.jpeg)
+
+![First S-A-S Cohort!](img/IMG_4655.jpeg)

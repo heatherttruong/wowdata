@@ -3,16 +3,28 @@ title: "About Me"
 about:
   id: me
   template: broadside
-  image: img/profile.png
+  image: https://media.licdn.com/dms/image/v2/D5603AQFR6nwcjk-w6A/profile-displayphoto-scale_400_400/B56ZosBYscJkAk-/0/1761675157973?e=1764806400&v=beta&t=IcfeHqZaGDsRgTKycgUE4teH_gaUaJRBXxA8ByoZSeA
 ---
 
-:::{#me}
-
+::: {#me}
 ## Goals
+Contribute to our understanding of global biogeochemical cycling.
+Maybe pursue a PhD in the future... 
 
 ## Education
 
-## Experience
+2025-2027 Master's of Science in Oceanography at the University of New Hampshire
+\
+2020-2024 Bachelor's of Science in Marine Science and Environmental Studies at Eckerd College
+
+## Research Experience
+Oct 2025-Nov 2025 MURI Deep Ocean Seabed Experiment on R/V Sally Ride
+\
+Jan 2023-Jun 2024 Microplastics in Tampa Bay
+\
+Jun 2023-Aug 2023 Cooperative Institute of Great Lakes Research Summer Fellowship on R/V Laurentian
+\
+Feb 2022-Dec 2022 Scientist-at-Sea Researcher on R/V Weatherbird II
 
 :::
 
